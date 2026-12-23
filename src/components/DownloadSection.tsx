@@ -60,7 +60,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ lang, t }) => 
               </p>
 
               <div className="flex flex-wrap items-center justify-center gap-4">
-                <MagneticCta onClick={() => setDownloadNotice(t.download.androidLabel)}>
+                <MagneticCta onClick={() => { window.location.href = 'https://github.com/KIRA222847584/warattil-site/releases/download/v1.0.0/Wartil_v20.8.0.apk'; }}>
                   <Download className="h-4.5 w-4.5" aria-hidden="true" />
                   <span>{t.download.primaryBtn}</span>
                 </MagneticCta>
