@@ -1,0 +1,6 @@
+{
+  "name": "وَرَتِّل — Warattil",
+  "description": "تطبيق مجاني وبدون إعلانات لحفظ القرآن الكريم ومراجعته وتلاوته دون إنترنت، مع التسميع الصوتي وإبراز الأخطاء ومكتبة المتون والتفاسير وتلاوات ورش.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
