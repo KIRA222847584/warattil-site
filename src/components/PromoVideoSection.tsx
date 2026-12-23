@@ -13,9 +13,9 @@ const VIDEO_POSTER = '/src/assets/images/promo_video_poster_1798050429135.jpg';
 
 /**
  * Deploy-time video drop-in path:
- * Place your final MP4 promo file at /public/video/warattil-promo-v2.mp4.
+ * Place your final MP4 promo file at /public/video/warattil-promo.mp4.
  */
-const DEPLOY_VIDEO_SRC = '/video/warattil-promo-v2.mp4';
+const DEPLOY_VIDEO_SRC = '/video/warattil-promo.mp4';
 
 export const PromoVideoSection: React.FC<PromoVideoSectionProps> = ({ lang, t }) => {
   const isAr = lang === 'ar';
